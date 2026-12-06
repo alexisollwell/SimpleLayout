@@ -5,7 +5,7 @@ import InstagramRouterApp from './screens/instagram-router/InstagramRouterApp.vu
 import ResponsiveScreen from './screens/ResponsiveScreen.vue'
 import DemoScreen from './screens/DemoScreen.vue'
 
-const version = ref('router')//router o router
+const version = ref('state')//router o state
 </script>
 
 <template>
